@@ -5,7 +5,7 @@ public class Demo {
     }
 
     public static void main(String[] args) throws Exception {
-        Object result = Add(5, 10);
-        Add(2, 3);
+        int result = Add(5, 3);
+        System.out.println("5 + 3 = " + result);
     }
 }
